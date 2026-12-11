@@ -124,6 +124,12 @@ h2{margin:6px 0 2px;font:400 clamp(40px,12vw,52px)/1.1 var(--script);color:var(-
 .person .wa{background:#2f7d4f;box-shadow:0 4px 0 #1d5233}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important}}
 </style>
+<script>
+/* Always start from the envelope: no restored scroll position or #page in the address */
+try{history.scrollRestoration="manual"}catch(e){}
+if(location.hash)history.replaceState(null,"",location.pathname+location.search);
+window.addEventListener("pageshow",e=>{if(e.persisted)location.reload();else window.scrollTo(0,0)});
+</script>
 </head>
 <body class="locked">
 
@@ -209,6 +215,9 @@ h2{margin:6px 0 2px;font:400 clamp(40px,12vw,52px)/1.1 var(--script);color:var(-
     setTimeout(()=>{env.classList.add("gone");document.body.classList.remove("locked");},1500);
     setTimeout(()=>env.remove(),2800);};
   el("open").addEventListener("click",open);
+  // Swipe-up buttons scroll without adding #page to the address
+  document.querySelectorAll('a.cue').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();
+    document.querySelector(a.getAttribute("href")).scrollIntoView({behavior:"smooth"})}));
   env.addEventListener("click",e=>{if(e.target===env)open()});
 }
 </script>
