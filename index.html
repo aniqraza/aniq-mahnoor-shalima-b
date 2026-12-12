@@ -74,9 +74,9 @@ section{position:relative;scroll-snap-align:start}
 .frame>img{display:block;width:100%;height:100%;object-fit:cover}
 #cover .frame{box-shadow:0 0 0 2px var(--gold),0 20px 60px rgba(0,0,0,.5)}
 .cue{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom) + 14px);transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;align-items:center;gap:2px;
-  color:#f8e8c4;font-size:15px;letter-spacing:.04em;white-space:nowrap;text-decoration:none;padding:8px 18px 6px;border-radius:30px;background:rgba(27,26,59,.88);box-shadow:0 0 0 1.5px var(--gold),0 4px 14px rgba(0,0,0,.35)}
+  color:#f8e8c4;font-size:15px;letter-spacing:.04em;white-space:nowrap;text-decoration:none;padding:5px 16px 3px;border-radius:30px;background:rgba(27,26,59,.88);box-shadow:0 0 0 1.5px var(--gold),0 4px 14px rgba(0,0,0,.35)}
 .cue:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.cue svg{width:18px;height:18px;animation:bob 1.6s ease-in-out infinite}
+.cue svg{width:15px;height:15px;animation:bob 1.6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(4px)}}
 
 /* ---------- Card ---------- */
@@ -108,12 +108,12 @@ h2{margin:6px 0 2px;font:400 clamp(40px,12vw,52px)/1.1 var(--script);color:var(-
 .sub{margin:2px 0 0;font-size:18px}
 .venue-name{font-weight:600;font-size:20px;margin:0;color:var(--navy)}
 .addr{margin:2px 0 16px}
-.btns{display:grid;gap:10px}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 18px;border-radius:40px;text-decoration:none;font:600 17px/1.2 var(--serif);letter-spacing:.02em;
-  background:var(--red);color:#fff;box-shadow:0 4px 0 #8f2a17;transition:transform .15s}
+.btns{display:grid;gap:8px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:6px 16px;border-radius:40px;text-decoration:none;font:600 16px/1.2 var(--serif);letter-spacing:.02em;
+  background:var(--red);color:#fff;box-shadow:0 3px 0 #8f2a17;transition:transform .15s}
 .btn:active{transform:translateY(2px);box-shadow:0 2px 0 #8f2a17}
 .btn.alt{background:var(--navy);box-shadow:0 4px 0 #0c0b22;color:#f8e8c4}
-.btn svg{width:20px;height:20px;flex:none}
+.btn svg{width:17px;height:17px;flex:none}
 .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .rsvp{display:grid;gap:12px;text-align:center}
 .person{background:rgba(255,255,255,.45);border:1px solid rgba(27,26,59,.15);border-radius:14px;padding:12px 12px 14px}
@@ -167,7 +167,6 @@ window.addEventListener("pageshow",e=>{if(e.persisted)location.reload();else win
     <div class="wrap">
       <p class="kicker">Counting down to the</p>
       <h2>Shalima</h2>
-      <p class="names">of Syed Aniq Raza Naqvi &amp; Mahnoor Shafqat</p>
       <div class="count" id="count" aria-live="off">
         <div><b id="cd-d">0</b><span>days</span></div><div><b id="cd-h">0</b><span>hours</span></div>
         <div><b id="cd-m">0</b><span>mins</span></div><div><b id="cd-s">0</b><span>secs</span></div>
